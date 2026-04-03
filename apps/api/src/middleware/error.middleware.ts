@@ -1,5 +1,5 @@
 import { NextFunction, Request, Response } from "express";
-import { AppError } from "../utils/app-error.js";
+import { AppError } from "../utils/app-error";
 
 type ErrorResponse = {
   success: boolean;
